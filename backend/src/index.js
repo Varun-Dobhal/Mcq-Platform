@@ -9,13 +9,13 @@ import adminRoutes from "./routes/admin.js";
 dotenv.config();
 
 const app = express();
-const PORT = process.env.PORT || 5000;
+const PORT = process.env.PORT || 3000;
 
 app.use(
   cors({
     origin: true,
     credentials: true,
-  })
+  }),
 );
 app.use(express.json({ limit: "1mb" }));
 
