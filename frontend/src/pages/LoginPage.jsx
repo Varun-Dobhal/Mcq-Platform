@@ -57,7 +57,9 @@ export default function LoginPage() {
       <div className="login-card">
         <div className="login-header">
           <h1 className="login-title">HACK-ERA CTF</h1>
-          <p className="login-subtitle2">Engineered by GEU</p>
+          <p className="login-subtitle2">
+            Engineered by V.DOBHAL-S.LOHANI-S.MALVIYA
+          </p>
           <p className="login-subtitle">
             Enter your details to start the challenge
           </p>
